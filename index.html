@@ -55,13 +55,20 @@ nav a:hover {
     display: flex;
     align-items: center;
     padding: 70px 9%;
-    background:
-    linear-gradient(90deg, rgba(0,0,0,.85),
-    rgba(0,0,0,.15)),
-    url('photo/Iceland1.jpg')
-    center/cover;
-}
 
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.65),
+            rgba(0,0,0,0.15)
+        ),
+        url('./photo/Iceland1.jpg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+    
 .hero-content {
     max-width: 650px;
 }
