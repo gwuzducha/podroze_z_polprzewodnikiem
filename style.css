@@ -208,3 +208,144 @@ footer {
     .trip { flex-direction: column; }
     .trip-photo { flex: none; min-height: 200px; width: 100%; }
 }
+/* ---------- podstrony wycieczek ---------- */
+.trip-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: flex-end;
+    padding: 50px 9%;
+    background-size: cover;
+    background-position: center;
+    background-color: #101010;
+}
+
+.hero-srebrna {
+    background-image:
+        linear-gradient(transparent 30%, rgba(0,0,0,.9)),
+        url('./photo/srebrnagora.jpg');
+}
+
+.trip-hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.trip-date {
+    color: #ff3949;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 25px 9%;
+}
+
+.trip-body {
+    padding: 10px 9% 70px;
+}
+
+.trip-body > p,
+.trip-body .day,
+.trip-body .total,
+.trip-body .quote,
+.trip-body h3 {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.trip-body > p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.day { margin-bottom: 55px; }
+
+.day h2 {
+    font-size: 26px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.day h2 span { color: #e32636; }
+
+.day h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff3949;
+    margin: 30px 0 12px;
+}
+
+.day p {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.day a { color: #ff3949; }
+
+.route-widget {
+    max-width: 640px;
+    margin: 15px 0;
+}
+
+.gallery {
+    columns: 3;
+    column-gap: 12px;
+    max-width: 1100px;
+    margin: 25px auto 0;
+}
+
+.gallery img {
+    width: 100%;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: block;
+    cursor: zoom-in;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 999;
+    cursor: zoom-out;
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox img {
+    max-width: 92vw;
+    max-height: 92vh;
+    border-radius: 10px;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin: 40px 0;
+}
+.total span { color: #e32636; }
+
+.quote {
+    color: #999;
+    font-style: italic;
+    border-left: 3px solid #e32636;
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+@media(max-width:900px) { .gallery { columns: 2; } }
+@media(max-width:700px) { .trip-body { padding: 10px 7% 60px; } }
+@media(max-width:550px) { .gallery { columns: 1; } }
