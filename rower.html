@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wyprawy rowerowe – Podróże z półprzewodnikiem</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e32636;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #e32636;
+}
+
+.hero {
+    min-height: 640px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.62) 0%,
+            rgba(0,0,0,0.28) 40%,
+            rgba(0,0,0,0.0) 70%
+        ),
+        url('./photo/Gdańsk.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #101010;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #ff3949;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: .98;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    color: #e32636;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 25px;
+    max-width: 480px;
+}
+
+.trips {
+    padding: 0 9% 75px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.trip {
+    display: flex;
+    background: #181818;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    transition: transform .25s ease;
+}
+
+.trip:hover {
+    transform: translateY(-5px);
+}
+
+.trip-photo {
+    flex: 0 0 40%;
+    min-height: 220px;
+    background-size: cover;
+    background-position: center;
+    background-color: #222;
+}
+
+.trip-info {
+    flex: 1;
+    padding: 30px 35px;
+}
+
+.trip-meta {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #e32636;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.trip h3 {
+    font-size: 26px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.trip p {
+    color: #ddd;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.trip-more {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #e32636;
+}
+
+footer {
+    background: #080808;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .trips {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .trip {
+        flex-direction: column;
+    }
+
+    .trip-photo {
+        flex: none;
+        min-height: 200px;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PODRÓŻE Z PÓŁPRZEWODNIKIEM<span>.</span></div>
+
+    <nav>
+        <a href="index.html">START</a>
+        <a href="gory.html">WYPRAWY</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-label">WYPRAWY NA ROWER</div>
+
+        <h1>
+            DWA<br>
+            <span>KÓŁKA,</span> DROGA.
+        </h1>
+
+        <p>
+            Trasy rowerowe na dwóch kółkach — od morskich szlaków
+            po dłuższe wyprawy. Kilometry, wiatr i widoki, których
+            z pociągu nie zobaczysz.
+        </p>
+    </div>
+</section>
+
+<section class="trips">
+
+    <a class="trip" href="miedzyzdroje-zgorzelec.html">
+        <div class="trip-photo" style="background-image: url('./photo/wolinsmall.jpg');"></div>
+        <div class="trip-info">
+            <div class="trip-meta">Lipiec 2027 · 5-6 dni · planowana</div>
+            <h3>Międzyzdroje → Zgorzelec</h3>
+            <p>Planowana na lipiec 2027 wielka wycieczka wzdłuż polskiego wybrzeża i dalej na południe — od morza w Międzyzdrojach aż do Zgorzelca na granicy z Niemcami. Szczegóły trasy wkrótce.</p>
+            <span class="trip-more">ZOBACZ PLAN →</span>
+        </div>
+    </a>
+
+    <!-- kolejne wycieczki wklejasz tutaj, kopiując cały blok <a class="trip">...</a> -->
+
+</section>
+
+<footer>
+    PODRÓŻE Z PÓŁPRZEWODNIKIEM © 2027
+    <br><br>
+    Mniej planowania. Więcej przygód.
+</footer>
+
+</body>
+</html>
