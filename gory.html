@@ -49,19 +49,31 @@ nav a:hover {
     color: #e32636;
 }
 
-.page-title {
-    padding: 60px 9% 10px;
-    font-size: 34px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+.hero {
+    min-height: 400px;
+    display: flex;
+    align-items: flex-end;
+    padding: 50px 9%;
+    background-image:
+        linear-gradient(transparent 30%, rgba(0,0,0,.9)),
+        url('./photo/konie.jpg');
+    background-size: cover;
+    background-position: center 65%;
+    background-color: #101010;
 }
 
-.page-title span {
+.hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
     color: #e32636;
 }
 
 .page-subtitle {
-    padding: 0 9% 40px;
+    padding: 25px 9% 40px;
     color: #999;
 }
 
@@ -147,7 +159,10 @@ footer {
         font-size: 10px;
     }
 
-    .page-title,
+    .hero {
+        padding: 40px 5%;
+    }
+
     .page-subtitle,
     .trips {
         padding-left: 5%;
@@ -178,12 +193,15 @@ footer {
     </nav>
 </header>
 
-<h1 class="page-title">WYPRAWY <span>W GÓRY.</span></h1>
+<section class="hero">
+    <h1>WYPRAWY <span>W GÓRY.</span></h1>
+</section>
+
 <p class="page-subtitle">Szlaki, granie i widoki, które trzeba było przejść na własnych nogach.</p>
 
 <section class="trips">
 
-    <a class="trip" href="srebrna_gora.html">
+    <a class="trip" href="srebrna-gora.html">
         <div class="trip-photo" style="background-image: url('./photo/srebrnagorasmall.jpg');"></div>
         <div class="trip-info">
             <div class="trip-meta">Góry Sowie · 14-15 czerwca 2024 · 2 dni</div>
