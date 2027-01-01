@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wyprawy w góry – Podróże z półprzewodnikiem</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e32636;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #e32636;
+}
+
+.page-title {
+    padding: 60px 9% 10px;
+    font-size: 34px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.page-title span {
+    color: #e32636;
+}
+
+.page-subtitle {
+    padding: 0 9% 40px;
+    color: #999;
+}
+
+.trips {
+    padding: 0 9% 75px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.trip {
+    display: flex;
+    background: #181818;
+    border-radius: 10px;
+    overflow: hidden;
+    text-decoration: none;
+    color: #fff;
+    transition: transform .25s ease;
+}
+
+.trip:hover {
+    transform: translateY(-5px);
+}
+
+.trip-photo {
+    flex: 0 0 40%;
+    min-height: 220px;
+    background-size: cover;
+    background-position: center;
+    background-color: #222;
+}
+
+.trip-info {
+    flex: 1;
+    padding: 30px 35px;
+}
+
+.trip-meta {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #e32636;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.trip h3 {
+    font-size: 26px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.trip p {
+    color: #ddd;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.trip-more {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #e32636;
+}
+
+footer {
+    background: #080808;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 10px;
+    }
+
+    .page-title,
+    .page-subtitle,
+    .trips {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .trip {
+        flex-direction: column;
+    }
+
+    .trip-photo {
+        flex: none;
+        min-height: 200px;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PODRÓŻE Z PÓŁPRZEWODNIKIEM<span>.</span></div>
+
+    <nav>
+        <a href="index.html">Start</a>
+        <a href="gory.html">Wyprawy</a>
+    </nav>
+</header>
+
+<h1 class="page-title">WYPRAWY <span>W GÓRY.</span></h1>
+<p class="page-subtitle">Szlaki, granie i widoki, które trzeba było przejść na własnych nogach.</p>
+
+<section class="trips">
+
+    <a class="trip">
+        <div class="trip-photo" style="background-image: url('./photo/Tatry2small.jpg');"></div>
+        <div class="trip-info">
+            <div class="trip-meta">Lato 2025 · 2 dni · 28 km</div>
+            <h3>Tatry — Morskie Oko i okolice</h3>
+            <p>Klasyk, który zawsze się broni. Wschód nad Morskim Okiem, potem cały dzień wśród szczytów. Zmęczenie duże, widoki większe.</p>
+            <span class="trip-more">ZOBACZ RELACJĘ →</span>
+        </div>
+    </a>
+
+    <!-- kolejne wycieczki wklejasz tutaj, kopiując cały blok <a class="trip">...</a> -->
+
+</section>
+
+<footer>
+    PODRÓŻE Z PÓŁPRZEWODNIKIEM © 2027
+    <br><br>
+    Mniej planowania. Więcej przygód.
+</footer>
+
+</body>
+</html>
