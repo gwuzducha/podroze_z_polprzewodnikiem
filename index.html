@@ -1,12 +1,282 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Podróże z półprzewodnikiem</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podróże z półprzewodnikiem</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e32636;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #e32636;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 9%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.85),
+    rgba(0,0,0,.15)),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=2000')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #ff3949;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: .98;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.hero h1 span {
+    color: #e32636;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 25px;
+    max-width: 480px;
+}
+
+.section {
+    padding: 75px 9%;
+}
+
+.section-title {
+    font-size: 32px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #e32636;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 35px;
+}
+
+.choices {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.choice {
+    position: relative;
+    min-height: 360px;
+    display: flex;
+    align-items: end;
+    overflow: hidden;
+    text-decoration: none;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    transition: .3s;
+}
+
+.choice:hover {
+    transform: translateY(-6px);
+}
+
+.choice::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.9));
+}
+
+.bike {
+    background-image:
+    url('https://images.unsplash.com/photo-1544191696-15693072aee4?w=1000');
+}
+
+.mountains {
+    background-image:
+    url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=1000');
+}
+
+.choice-content {
+    position: relative;
+    padding: 35px;
+}
+
+.choice h3 {
+    font-size: 38px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.choice p {
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.choice span {
+    color: #ff3949;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+footer {
+    background: #080808;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
+    header {
+        padding: 0 5%;
+    }
+
+    nav a {
+        margin-left: 10px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 7%;
+    }
+
+    .choices {
+        grid-template-columns: 1fr;
+    }
+
+    .choice {
+        min-height: 300px;
+    }
+
+    .section {
+        padding: 55px 7%;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>🚴 Podróże z półprzewodnikiem</h1>
-    <p>Witaj na stronie naszych wspólnych wypraw!</p>
+
+<header>
+    <div class="logo">PODRÓŻE<span>.</span></div>
+
+    <nav>
+        <a href="#start">Start</a>
+        <a href="#wybierz">Wyprawy</a>
+    </nav>
+</header>
+
+<section class="hero" id="start">
+    <div class="hero-content">
+        <div class="hero-label">CZAS NA PRZYGODĘ</div>
+
+        <h1>
+            RUSZAJMY<br>
+            W <span>DROGĘ.</span>
+        </h1>
+
+        <p>
+            Nowe miejsca, piękne trasy i wspólne przygody.
+            Wskakuj na rower albo załóż buty trekkingowe.
+            Reszta to już tylko droga przed nami.
+        </p>
+    </div>
+</section>
+
+<section class="section" id="wybierz">
+
+    <h2 class="section-title">
+        JAKĄ PRZYGODĘ <span>WYBIERASZ?</span>
+    </h2>
+
+    <p class="subtitle">
+        Wybierz kierunek i znajdź swoją następną wyprawę.
+    </p>
+
+    <div class="choices">
+
+        <a href="rower.html" class="choice bike">
+            <div class="choice-content">
+                <h3>Na rower</h3>
+                <p>Trasy rowerowe, kilometry i odkrywanie świata na dwóch kółkach.</p>
+                <span>ZOBACZ WYPRAWY →</span>
+            </div>
+        </a>
+
+        <a href="gory.html" class="choice mountains">
+            <div class="choice-content">
+                <h3>W góry</h3>
+                <p>Górskie szlaki, piękne widoki i przygody na własnych nogach.</p>
+                <span>ZOBACZ WYPRAWY →</span>
+            </div>
+        </a>
+
+    </div>
+</section>
+
+<footer>
+    PODRÓŻE Z PÓŁPRZEWODNIKIEM © 2027
+    <br><br>
+    Mniej planowania. Więcej przygód.
+</footer>
+
 </body>
 </html>
