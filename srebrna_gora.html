@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srebrna Góra — Podróże z półprzewodnikiem</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #101010;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    height: 75px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #111;
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span { color: #e32636; }
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 25px;
+}
+
+nav a:hover { color: #e32636; }
+
+.trip-hero {
+    min-height: 420px;
+    display: flex;
+    align-items: flex-end;
+    padding: 50px 9%;
+    background-image:
+        linear-gradient(transparent 30%, rgba(0,0,0,.9)),
+        url('./photo/Tatry.jpg');
+    background-size: cover;
+    background-position: center;
+    background-color: #101010;
+}
+
+.trip-hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+}
+
+.trip-meta {
+    padding: 25px 9%;
+    color: #ff3949;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.trip-body {
+    padding: 10px 9% 70px;
+    max-width: 900px;
+}
+
+.trip-body > p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+.day {
+    margin-bottom: 55px;
+}
+
+.day h2 {
+    font-size: 26px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.day h2 span { color: #e32636; }
+
+.day h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #ff3949;
+    margin: 30px 0 12px;
+}
+
+.day p {
+    color: #ddd;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.day a { color: #ff3949; }
+
+.route-widget {
+    max-width: 640px;
+    margin: 15px 0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin: 40px 0;
+}
+
+.total span { color: #e32636; }
+
+.quote {
+    color: #999;
+    font-style: italic;
+    border-left: 3px solid #e32636;
+    padding-left: 20px;
+    margin-bottom: 40px;
+}
+
+footer {
+    background: #080808;
+    padding: 30px;
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width:700px) {
+    .gallery { grid-template-columns: 1fr; }
+    .trip-body { padding: 10px 7% 60px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">PODRÓŻE Z PÓŁPRZEWODNIKIEM<span>.</span></div>
+    <nav>
+        <a href="index.html">Start</a>
+        <a href="gory.html">Wyprawy</a>
+    </nav>
+</header>
+
+<section class="trip-hero">
+    <h1>Srebrna<br>Góra.</h1>
+</section>
+
+<div class="trip-meta">Góry Sowie · Majowy weekend 2024 · 2 dni</div>
+
+<section class="trip-body">
+
+    <p>
+        Czas spełnić swoje marzenia! Majowy weekend w górach.
+        Krótka wycieczka po mniej znanych trasach Gór Sowich
+        z noclegiem w Srebrnej Górze.
+    </p>
+
+    <div class="day">
+        <h2>Dzień 1 <span>· 15.06.2024</span></h2>
+
+        <h3>Dojazd</h3>
+        <p>
+            Pociąg Wrocław → Ścinawka Średnia (przesiadka w Wałbrzychu Głównym),
+            7:10 → 9:42, 33,30 zł.
+        </p>
+
+        <h3>Trasa</h3>
+        <div class="route-widget">
+            <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/3kbty.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe>
+            <a href="https://mapa-turystyczna.pl/route/3kbty" target="_blank" rel="noopener">Ścinawka Średnia, wiadukty – Przełęcz Srebrna ↗</a>
+        </div>
+
+        <h3>Nocleg</h3>
+        <p>
+            <a href="https://www.srebrna.com/noclegi-srebrna-gora/" target="_blank" rel="noopener">Centrum Turystyki Niekonwencjonalnej</a> —
+            170–220 zł za dwie osoby ze śniadaniem.
+            Pokoje rezerwuję po 30.04, deklaracje do tego dnia!
+        </p>
+    </div>
+
+    <div class="day">
+        <h2>Dzień 2 <span>· 16.06.2024</span></h2>
+
+        <h3>Trasa</h3>
+        <div class="route-widget">
+            <iframe src="https://mapa-turystyczna.pl/map/widget/route/h1l0p1/3kboq.html" height="680" style="width:100%;border:0;" loading="lazy"></iframe>
+            <a href="https://mapa-turystyczna.pl/route/3kboq" target="_blank" rel="noopener">Przełęcz Srebrna – Bielawa ↗</a>
+        </div>
+
+        <h3>Powrót</h3>
+        <p>Pociąg Bielawa → Wrocław, 15:27 → 17:02, 20 zł.</p>
+    </div>
+
+    <div class="total">Łączny koszt: <span>~180 zł</span></div>
+
+    <p class="quote">
+        Cisza, spokój, piękna pogoda i wspaniałe towarzystwo — kompletnie za darmo!
+    </p>
+
+    <h3 style="margin-top:0;">Kilka zdjęć dla zachęty</h3>
+    <div class="gallery">
+        <img src="https://cdn.mapa-turystyczna.pl/photo/58518.jpg" alt="Koci grzbiet">
+        <img src="https://cdn.mapa-turystyczna.pl/photo/69773.jpg" alt="Koci grzbiet">
+        <img src="https://cdn.mapa-turystyczna.pl/photo/11730.jpg" alt="Góry Sowie">
+        <img src="https://pufoswiat.pl/wp-content/uploads/2020/12/srebrna-gora-8.jpg" alt="Wiadukt w Srebrnej Górze">
+    </div>
+
+</section>
+
+<footer>
+    PODRÓŻE Z PÓŁPRZEWODNIKIEM © 2027
+    <br><br>
+    Mniej planowania. Więcej przygód.
+</footer>
+
+</body>
+</html>
