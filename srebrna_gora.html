@@ -47,7 +47,7 @@ nav a:hover { color: #e32636; }
     padding: 50px 9%;
     background-image:
         linear-gradient(transparent 30%, rgba(0,0,0,.9)),
-        url('./photo/srebrnagora.jpg');
+        url('./photo/SrebrnaGorasmall.jpg');
     background-size: cover;
     background-position: center;
     background-color: #101010;
@@ -129,17 +129,41 @@ nav a:hover { color: #e32636; }
 }
 
 .gallery {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
-    margin-top: 20px;
+    columns: 3;
+    column-gap: 12px;
+    max-width: 1100px;
+    margin: 25px auto 0;
 }
 
 .gallery img {
     width: 100%;
-    height: 260px;
-    object-fit: cover;
-    border-radius: 4px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: block;
+    cursor: zoom-in;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.gallery img:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+#lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 999;
+    cursor: zoom-out;
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox img {
+    max-width: 92vw;
+    max-height: 92vh;
+    border-radius: 10px;
 }
 
 .total {
@@ -167,10 +191,11 @@ footer {
     font-size: 13px;
 }
 
+@media(max-width:900px) { .gallery { columns: 2; } }
 @media(max-width:700px) {
-    .gallery { grid-template-columns: 1fr; }
     .trip-body { padding: 10px 7% 60px; }
 }
+@media(max-width:550px) { .gallery { columns: 1; } }
 </style>
 </head>
 
@@ -193,7 +218,7 @@ footer {
 <section class="trip-body">
 
     <p>
-        Czas spełnić swoje marzenia! Majowy weekend w górach.
+        Czas spełnić swoje marzenia! Czerwcowy weekend w górach.
         Krótka wycieczka po mniej znanych trasach Gór Sowich
         z noclegiem w Srebrnej Górze.
     </p>
@@ -240,21 +265,34 @@ footer {
         Cisza, spokój, piękna pogoda i wspaniałe towarzystwo — kompletnie za darmo!
     </p>
 
-    <h3 style="margin-top:0;">Kilka zdjęć dla zachęty</h3>
+    <h3>Kilka kadrów z wyprawy</h3>
     <div class="gallery">
-        <img src="https://cdn.mapa-turystyczna.pl/photo/58518.jpg" alt="Koci grzbiet">
-        <img src="https://cdn.mapa-turystyczna.pl/photo/69773.jpg" alt="Koci grzbiet">
-        <img src="https://cdn.mapa-turystyczna.pl/photo/11730.jpg" alt="Góry Sowie">
-        <img src="https://pufoswiat.pl/wp-content/uploads/2020/12/srebrna-gora-8.jpg" alt="Wiadukt w Srebrnej Górze">
+        <img src="./photo/srebrna1.jpg" alt="Kadr 1 z wyprawy" onclick="openLightbox(this)">
+        <img src="./photo/srebrna2.jpg" alt="Kadr 2 z wyprawy" onclick="openLightbox(this)">
+        <img src="./photo/srebrna3.jpg" alt="Kadr 3 z wyprawy" onclick="openLightbox(this)">
+        <img src="./photo/srebrna4.jpg" alt="Kadr 4 z wyprawy" onclick="openLightbox(this)">
+        <img src="./photo/srebrna5.jpg" alt="Kadr 5 z wyprawy" onclick="openLightbox(this)">
     </div>
 
 </section>
+
+<div id="lightbox" onclick="this.style.display='none'">
+    <img id="lightbox-img" src="" alt="Powiększone zdjęcie">
+</div>
 
 <footer>
     PODRÓŻE Z PÓŁPRZEWODNIKIEM © 2027
     <br><br>
     Mniej planowania. Więcej przygód.
 </footer>
+
+<script>
+function openLightbox(img) {
+    const lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = img.src;
+    lb.style.display = 'flex';
+}
+</script>
 
 </body>
 </html>
