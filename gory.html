@@ -50,26 +50,53 @@ nav a:hover {
 }
 
 .hero {
-    min-height: 400px;
+    min-height: 640px;
     display: flex;
-    align-items: flex-end;
-    padding: 50px 9%;
+    align-items: center;
+    padding: 70px 9%;
     background-image:
-        linear-gradient(transparent 30%, rgba(0,0,0,.9)),
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,0.62) 0%,
+            rgba(0,0,0,0.28) 40%,
+            rgba(0,0,0,0.0) 70%
+        ),
         url('./photo/konie.jpg');
     background-size: cover;
     background-position: center 65%;
+    background-repeat: no-repeat;
     background-color: #101010;
 }
 
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #ff3949;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
 .hero h1 {
-    font-size: clamp(38px, 6vw, 64px);
+    font-size: clamp(45px, 8vw, 85px);
+    line-height: .98;
     font-weight: 900;
     text-transform: uppercase;
 }
 
 .hero h1 span {
     color: #e32636;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-top: 25px;
+    max-width: 480px;
 }
 
 .page-subtitle {
@@ -194,7 +221,19 @@ footer {
 </header>
 
 <section class="hero">
-    <h1>WYPRAWY <span>W GÓRY.</span></h1>
+    <div class="hero-content">
+        <div class="hero-label">WYPRAWY W GÓRY</div>
+
+        <h1>
+            SZLAKI,<br>
+            <span>GRANIE,</span> WIDOKI.
+        </h1>
+
+        <p>
+            Relacje z górskich wycieczek — od mniej znanych tras
+            po klasyczne szlaki. Wszystko przejście na własnych nogach.
+        </p>
+    </div>
 </section>
 
 <p class="page-subtitle">Szlaki, granie i widoki, które trzeba było przejść na własnych nogach.</p>
