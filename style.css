@@ -344,3 +344,25 @@ footer {
 @media(max-width:900px) { .gallery { columns: 2; } }
 @media(max-width:700px) { .trip-body { padding: 10px 7% 60px; } }
 @media(max-width:550px) { .gallery { columns: 1; } }
+
+.trips-divider {
+    width: 100%;
+    text-align: center;
+    margin: 50px 0 10px;
+}
+
+.trips-divider h2 {
+    font-size: 1.6em;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #bbb;
+}
+
+.trips-divider h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #fff;
+    margin: 12px auto 0;
+}
